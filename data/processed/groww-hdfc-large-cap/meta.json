@@ -1,7 +1,7 @@
 {
   "authority": "REFERENCE",
   "content_file": "content.md",
-  "content_hash": "050dc9621887d54b29e35b18c948ac42c98110054b8839b7c5a948df96243117",
+  "content_hash": "d366b3464693451e830c4b3bdb89c0a58aaacb72df1a513cf0d13f6f7fade79c",
   "doc_type": "scheme_page",
   "fetched_at": "2026-12-27",
   "parser": "html",
@@ -14,6 +14,7 @@
   "title": "HDFC Large Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
   "topics": [
     "expense_ratio",
+    "fund_size",
     "exit_load",
     "min_sip",
     "riskometer",

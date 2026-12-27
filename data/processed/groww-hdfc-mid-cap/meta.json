@@ -1,7 +1,7 @@
 {
   "authority": "REFERENCE",
   "content_file": "content.md",
-  "content_hash": "06e00bd74f0669e51448c69524c086e934827d78fd7783bdd68f65df7e74f395",
+  "content_hash": "107ecf829a3d6ebbfcc25e672935f989ce87967a5f2b576cb4d8fbd009819a5e",
   "doc_type": "scheme_page",
   "fetched_at": "2026-12-27",
   "parser": "html",
@@ -14,6 +14,7 @@
   "title": "HDFC Mid Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
   "topics": [
     "expense_ratio",
+    "fund_size",
     "exit_load",
     "min_sip",
     "riskometer",

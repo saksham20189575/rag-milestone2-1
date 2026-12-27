@@ -1,7 +1,7 @@
 {
   "authority": "REFERENCE",
   "content_file": "content.md",
-  "content_hash": "faf27a9ca3b34f8ec44674580575c05359fcc791d00cdae1e955ee6b04d43e88",
+  "content_hash": "73566fe93d995e3e29fde914d1f1d8f40dc2b7b0f102e91bc18927364b2aea9a",
   "doc_type": "scheme_page",
   "fetched_at": "2026-12-27",
   "parser": "html",
@@ -14,6 +14,7 @@
   "title": "HDFC Silver ETF FoF Direct Growth - NAV, Mutual Fund Performance & Portfolio",
   "topics": [
     "expense_ratio",
+    "fund_size",
     "exit_load",
     "min_sip",
     "riskometer",

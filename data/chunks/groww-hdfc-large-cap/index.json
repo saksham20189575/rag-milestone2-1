@@ -17,9 +17,23 @@
     },
     {
       "authority": "REFERENCE",
-      "chunk_id": "groww-hdfc-large-cap#exit_load-02",
+      "chunk_id": "groww-hdfc-large-cap#fund_size-02",
       "fetched_at": "2026-12-27",
-      "file": "exit_load-02.md",
+      "file": "fund_size-02.md",
+      "scheme_id": "hdfc-large-cap-fund-direct-growth",
+      "section_title": "fund_size",
+      "source_id": "groww-hdfc-large-cap",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "token_count": 18,
+      "topics": [
+        "fund_size"
+      ]
+    },
+    {
+      "authority": "REFERENCE",
+      "chunk_id": "groww-hdfc-large-cap#exit_load-03",
+      "fetched_at": "2026-12-27",
+      "file": "exit_load-03.md",
       "scheme_id": "hdfc-large-cap-fund-direct-growth",
       "section_title": "exit_load",
       "source_id": "groww-hdfc-large-cap",
@@ -31,9 +45,9 @@
     },
     {
       "authority": "REFERENCE",
-      "chunk_id": "groww-hdfc-large-cap#min_sip-03",
+      "chunk_id": "groww-hdfc-large-cap#min_sip-04",
       "fetched_at": "2026-12-27",
-      "file": "min_sip-03.md",
+      "file": "min_sip-04.md",
       "scheme_id": "hdfc-large-cap-fund-direct-growth",
       "section_title": "min_sip",
       "source_id": "groww-hdfc-large-cap",
@@ -45,9 +59,9 @@
     },
     {
       "authority": "REFERENCE",
-      "chunk_id": "groww-hdfc-large-cap#riskometer-04",
+      "chunk_id": "groww-hdfc-large-cap#riskometer-05",
       "fetched_at": "2026-12-27",
-      "file": "riskometer-04.md",
+      "file": "riskometer-05.md",
       "scheme_id": "hdfc-large-cap-fund-direct-growth",
       "section_title": "riskometer",
       "source_id": "groww-hdfc-large-cap",
@@ -59,9 +73,9 @@
     },
     {
       "authority": "REFERENCE",
-      "chunk_id": "groww-hdfc-large-cap#benchmark-05",
+      "chunk_id": "groww-hdfc-large-cap#benchmark-06",
       "fetched_at": "2026-12-27",
-      "file": "benchmark-05.md",
+      "file": "benchmark-06.md",
       "scheme_id": "hdfc-large-cap-fund-direct-growth",
       "section_title": "benchmark",
       "source_id": "groww-hdfc-large-cap",
@@ -69,20 +83,6 @@
       "token_count": 20,
       "topics": [
         "benchmark"
-      ]
-    },
-    {
-      "authority": "REFERENCE",
-      "chunk_id": "groww-hdfc-large-cap#fund_size-06",
-      "fetched_at": "2026-12-27",
-      "file": "fund_size-06.md",
-      "scheme_id": "hdfc-large-cap-fund-direct-growth",
-      "section_title": "fund_size",
-      "source_id": "groww-hdfc-large-cap",
-      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-      "token_count": 18,
-      "topics": [
-        "fund_size"
       ]
     },
     {
