@@ -1,0 +1,23 @@
+{
+  "authority": "REFERENCE",
+  "content_file": "content.md",
+  "content_hash": "7ebc37bc71b43344547be04a98c1ee65ffe5a1edd43663cfef67cbef7c821341",
+  "doc_type": "scheme_page",
+  "fetched_at": "2026-12-27",
+  "parser": "html",
+  "scheme_id": "hdfc-small-cap-fund-direct-growth",
+  "scheme_ids": [
+    "hdfc-small-cap-fund-direct-growth"
+  ],
+  "source_id": "groww-hdfc-small-cap",
+  "text_hash": "804c361f06fd431dca163a3d7d67a805ac0ecc20012fa572b3fbcf82812462e2",
+  "title": "HDFC Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
+  "topics": [
+    "expense_ratio",
+    "exit_load",
+    "min_sip",
+    "riskometer",
+    "benchmark"
+  ],
+  "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+}

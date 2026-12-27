@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FundFacts — Mutual Fund FAQ Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Lato:wght@400;500;600;700&family=Spline+Sans+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header" id="header">
+      <div class="site-header__inner">
+        <span class="brand">FundFacts</span>
+        <div
+          id="disclaimer"
+          class="disclaimer-pill"
+          role="note"
+          aria-label="Compliance disclaimer"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+          <span id="disclaimer-text">Facts-only. No investment advice.</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section id="welcome" class="welcome" aria-label="Welcome and supported schemes">
+        <p id="welcome-message" class="welcome__copy">
+          Ask factual questions about HDFC mutual fund schemes. Answers are short,
+          source-backed, and never investment advice.
+        </p>
+
+        <div id="examples" aria-label="Example questions">
+          <span class="section-label">Example questions</span>
+          <div id="example-list" class="example-list"></div>
+        </div>
+
+        <div aria-label="Covered schemes">
+          <span class="section-label">Covered schemes</span>
+          <div id="scheme-list" class="scheme-chips"></div>
+        </div>
+      </section>
+
+      <section id="messages" class="messages" aria-label="Conversation history" aria-live="polite"></section>
+
+      <div
+        id="loading-indicator"
+        class="loading"
+        role="status"
+        aria-live="polite"
+        aria-hidden="true"
+      >
+        <div class="typing-dots" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <span>Checking official AMC and AMFI disclosures…</span>
+      </div>
+    </main>
+
+    <footer id="composer" class="composer">
+      <div class="composer__inner">
+        <form id="chat-form">
+          <div class="composer__box">
+            <label class="block">
+              <span class="sr-only">Ask a factual question</span>
+              <textarea
+                id="composer-input"
+                class="composer__input"
+                rows="2"
+                maxlength="500"
+                placeholder="Ask about expense ratio, exit load, SIP, riskometer…"
+                aria-describedby="composer-privacy-hint composer-char-hint"
+              ></textarea>
+            </label>
+            <div class="composer__toolbar">
+              <span id="composer-char-hint" class="char-hint">
+                <span id="char-count">0</span> / 500 · Max 500 characters
+              </span>
+              <button id="send-btn" class="send-btn" type="submit">
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+                <span>Send</span>
+              </button>
+            </div>
+          </div>
+          <p id="composer-privacy-hint" class="privacy-hint">
+            Do not enter PAN, Aadhaar, account numbers, OTPs, email, or phone numbers.
+          </p>
+        </form>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

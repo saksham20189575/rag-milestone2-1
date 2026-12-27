@@ -1,0 +1,377 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FundFacts — Mutual Fund FAQ Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'link': '#1D4ED8',
+        'warning': '#7C4A03',
+        'warning-container': '#FEF7E6',
+        'light-primary': '#00433D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F5C54',
+        'light-on-primary-container': '#8FD2C7',
+        'light-secondary': '#4B635F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CDE8E2',
+        'light-on-secondary-container': '#1D3531',
+        'light-tertiary': '#5E2D1A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7A432E',
+        'light-on-tertiary-container': '#FFB398',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF8',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F8FAF8',
+        'light-surface-dim': '#D8DBD9',
+        'light-surface-bright': '#F8FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F2',
+        'light-surface-container': '#ECEEEC',
+        'light-surface-container-high': '#E6E9E7',
+        'light-surface-container-highest': '#E1E3E1',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DBE5E2',
+        'light-on-surface-variant': '#3F4947',
+        'light-outline': '#6F7977',
+        'light-outline-variant': '#BEC9C6',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#EFF1EF',
+        'light-inverse-primary': '#90D3C8',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+      },
+      fontFamily: {
+        'brand': ['"Alegreya"', 'sans-serif'],
+        'headline': ['"Lato"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'brand-wordmark': ['24px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .canvas-wash {
+      background-color: #F8FAF8;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(205, 232, 226, 0.28) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 40% at 85% 100%, rgba(219, 229, 226, 0.25) 0%, transparent 65%);
+    }
+    @keyframes pulse-dot {
+      0%, 80%, 100% { opacity: 0.3; transform: scale(0.85); }
+      40% { opacity: 1; transform: scale(1); }
+    }
+    .typing-dot-1 { animation: pulse-dot 1.4s infinite ease-in-out 0s; }
+    .typing-dot-2 { animation: pulse-dot 1.4s infinite ease-in-out 0.2s; }
+    .typing-dot-3 { animation: pulse-dot 1.4s infinite ease-in-out 0.4s; }
+    @media (prefers-reduced-motion: reduce) {
+      .typing-dot-1, .typing-dot-2, .typing-dot-3 { animation: none; opacity: 0.7; }
+    }
+  </style>
+</head>
+<body class="canvas-wash text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Slim Top Bar -->
+    <header id="header" data-section="header" class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[760px] mx-auto px-md sm:px-lg py-sm flex flex-wrap items-center justify-between gap-sm">
+        <div class="flex items-baseline gap-sm">
+          <!-- COMPONENT: typography-display -->
+          <span data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="brand-wordmark" class="font-brand text-brand-wordmark text-light-primary tracking-tight">FundFacts</span>
+        </div>
+
+        <!-- Persistent Disclaimer Pill -->
+        <!-- COMPONENT: chip-with-icon -->
+        <div id="disclaimer" data-section="disclaimer" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" role="note" aria-label="Compliance disclaimer" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-sm">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm">Facts-only. No investment advice.</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Chat Column -->
+    <main class="flex-1 w-full max-w-[760px] mx-auto px-md sm:px-lg pt-xl pb-lg flex flex-col gap-xl">
+
+      <!-- 1. Welcome / Empty State -->
+      <section id="welcome" data-section="welcome" aria-label="Welcome and supported schemes" class="flex flex-col gap-lg pb-lg border-b border-light-outline-variant">
+        <div class="flex flex-col gap-sm max-w-prose">
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">Ask factual questions about HDFC mutual fund schemes. Answers are short, source-backed, and never investment advice.</p>
+        </div>
+
+        <!-- Three Clickable Example Chips -->
+        <div id="examples" data-section="examples" class="flex flex-col gap-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Example questions</span>
+          <div class="flex flex-col items-start gap-sm">
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-example-query="What is the expense ratio of HDFC Mid Cap Fund Direct Growth?" class="example-chip inline-flex items-center text-left px-md py-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="body-sm">What is the expense ratio of HDFC Mid Cap Fund Direct Growth?</span>
+            </button>
+
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-example-query="What is the exit load for HDFC Small Cap Fund?" class="example-chip inline-flex items-center text-left px-md py-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="body-sm">What is the exit load for HDFC Small Cap Fund?</span>
+            </button>
+
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-example-query="What is the minimum SIP amount for HDFC Large Cap Fund?" class="example-chip inline-flex items-center text-left px-md py-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="body-sm">What is the minimum SIP amount for HDFC Large Cap Fund?</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Supported Schemes (Quiet Secondary Line) -->
+        <div class="flex flex-col gap-xs pt-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Covered schemes</span>
+          <div class="flex flex-wrap items-center gap-xs">
+            <!-- COMPONENT: chip-input -->
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center px-sm py-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">HDFC Mid Cap Fund (Direct, Growth)</span>
+            </span>
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center px-sm py-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">HDFC Small Cap Fund (Direct, Growth)</span>
+            </span>
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center px-sm py-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">HDFC Large Cap Fund (Direct, Growth)</span>
+            </span>
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center px-sm py-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">HDFC Silver ETF FoF (Direct, Growth)</span>
+            </span>
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center px-sm py-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">HDFC Multi Cap Fund (Direct, Growth)</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2, 3, 4. Chat Messages Stream -->
+      <section id="messages" data-section="messages" aria-label="Conversation history" class="flex flex-col gap-lg">
+
+        <!-- 2. User Question Bubble (Right-aligned, compact) -->
+        <div class="flex justify-end">
+          <div class="max-w-[82%] sm:max-w-[72%] bg-light-primary text-light-on-primary rounded-md px-md py-sm">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">What is the expense ratio of HDFC Mid Cap Fund Direct Growth?</p>
+          </div>
+        </div>
+
+        <!-- 3. Successful Factual Answer (Structured Response Block) -->
+        <div class="flex justify-start">
+          <!-- COMPONENT: card-elevated -->
+          <article id="response-card" data-section="response-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <!-- A) Answer body (1-3 sentences) -->
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                The Total Expense Ratio (TER) for HDFC Mid Cap Fund — Direct Plan (Growth) is <span class="tabular-nums font-semibold">0.76%</span> per annum, as disclosed in the scheme&#39;s monthly TER filing. Expense ratios are subject to periodic revision within SEBI regulatory limits.
+              </p>
+            </div>
+
+            <!-- B) Source row: label "Source" + one blue underlined link -->
+            <div class="flex flex-wrap items-baseline gap-sm pt-sm border-t border-light-surface-container-high">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Source</span>
+              <a href="#source-hdfc-midcap-ter" class="font-body text-body-sm text-link underline underline-offset-2 hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="body-sm">HDFC Mutual Fund — Total Expense Ratio (TER) Disclosure</span>
+              </a>
+            </div>
+
+            <!-- C) Footer in muted text -->
+            <footer class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+              <span data-design-text-token="mono-sm">Last updated from sources: 2026-03-15</span>
+            </footer>
+          </article>
+        </div>
+
+        <!-- Sample User Advisory Question (to contextualize the refusal state) -->
+        <div class="flex justify-end">
+          <div class="max-w-[82%] sm:max-w-[72%] bg-light-primary text-light-on-primary rounded-md px-md py-sm">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">Should I invest in HDFC Mid Cap Fund or HDFC Small Cap Fund for the next 5 years?</p>
+          </div>
+        </div>
+
+        <!-- 4. Sample Refusal Answer (Polite, facts-only reminder + educational AMFI/SEBI link) -->
+        <div class="flex justify-start">
+          <!-- COMPONENT: card-action -->
+          <article data-section="response-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <div class="flex items-start gap-sm">
+              <span class="material-symbols-outlined text-[18px] text-warning mt-0.5 shrink-0" aria-hidden="true">info</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                FundFacts provides factual scheme disclosures only and cannot recommend funds, compare future suitability, or give investment advice. You can review official scheme riskometers and Scheme Information Documents (SID), or consult a SEBI-registered Investment Adviser for personalized guidance.
+              </p>
+            </div>
+
+            <footer class="flex flex-wrap items-baseline gap-sm pt-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Source</span>
+              <a href="#amfi-sebi-investor-education" class="font-body text-body-sm text-link underline underline-offset-2 hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="body-sm">AMFI &amp; SEBI — Investor Education and Registered Investment Advisers</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+
+        <!-- 5a. Sample Loading State near Composer -->
+        <div id="loading-indicator" role="status" aria-live="polite" class="flex items-center gap-sm px-xs py-xs text-light-on-surface-variant">
+          <div class="inline-flex items-center gap-1" aria-hidden="true">
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary typing-dot-1"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary typing-dot-2"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary typing-dot-3"></span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Checking official AMC and AMFI disclosures…</span>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- 5b. Sticky Bottom Composer -->
+    <footer id="composer" data-section="composer" class="sticky bottom-0 z-20 bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-[760px] mx-auto px-md sm:px-lg py-md">
+        <form id="chat-form" class="flex flex-col gap-xs">
+          <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-sm focus-within:border-light-primary focus-within:ring-1 focus-within:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="block w-full">
+              <span class="sr-only" data-design-text-token="label-md">Ask a factual question</span>
+              <textarea id="composer-input" rows="2" maxlength="500" placeholder="Ask about expense ratio, exit load, SIP, riskometer…" aria-describedby="composer-privacy-hint composer-char-hint" class="w-full resize-none border-0 bg-transparent p-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0"></textarea>
+            </label>
+
+            <div class="flex items-center justify-between gap-md pt-xs px-xs">
+              <span id="composer-char-hint" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                <span id="char-count">0</span> / 500 · Max 500 characters
+              </span>
+
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-xs px-md py-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:opacity-90">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+                <span data-design-text-token="label-lg">Send</span>
+              </button>
+            </div>
+          </div>
+
+          <p id="composer-privacy-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-xs">
+            Do not enter PAN, Aadhaar, account numbers, OTPs, email, or phone numbers.
+          </p>
+        </form>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var input = document.getElementById('composer-input');
+      var charCount = document.getElementById('char-count');
+      var form = document.getElementById('chat-form');
+      var messages = document.getElementById('messages');
+      var loading = document.getElementById('loading-indicator');
+      var exampleChips = document.querySelectorAll('.example-chip');
+
+      function updateCount() {
+        if (input && charCount) {
+          charCount.textContent = String(input.value.length);
+        }
+      }
+
+      if (input) {
+        input.addEventListener('input', updateCount);
+      }
+
+      exampleChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var q = chip.getAttribute('data-example-query') || chip.textContent.trim();
+          if (input) {
+            input.value = q;
+            updateCount();
+            input.focus();
+          }
+        });
+      });
+
+      if (form && input && messages && loading) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var text = input.value.trim();
+          if (!text) return;
+
+          var userWrap = document.createElement('div');
+          userWrap.className = 'flex justify-end';
+          var userBubble = document.createElement('div');
+          userBubble.className = 'max-w-[82%] sm:max-w-[72%] bg-light-primary text-light-on-primary rounded-md px-md py-sm';
+          var userP = document.createElement('p');
+          userP.setAttribute('data-design-text-token', 'body-md');
+          userP.className = 'font-body text-body-md text-pretty';
+          userP.textContent = text;
+          userBubble.appendChild(userP);
+          userWrap.appendChild(userBubble);
+
+          messages.insertBefore(userWrap, loading);
+          input.value = '';
+          updateCount();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

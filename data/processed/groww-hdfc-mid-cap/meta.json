@@ -1,0 +1,23 @@
+{
+  "authority": "REFERENCE",
+  "content_file": "content.md",
+  "content_hash": "06e00bd74f0669e51448c69524c086e934827d78fd7783bdd68f65df7e74f395",
+  "doc_type": "scheme_page",
+  "fetched_at": "2026-12-27",
+  "parser": "html",
+  "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+  "scheme_ids": [
+    "hdfc-mid-cap-fund-direct-growth"
+  ],
+  "source_id": "groww-hdfc-mid-cap",
+  "text_hash": "cd9a3541fbeeb04c582bb978fcadaf803b3d2a7172fbad0c0bbb391d04590cf1",
+  "title": "HDFC Mid Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
+  "topics": [
+    "expense_ratio",
+    "exit_load",
+    "min_sip",
+    "riskometer",
+    "benchmark"
+  ],
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+}

@@ -1,0 +1,41 @@
+# Virtualenvs & Python junk
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Ephemeral / staging corpus (never ship)
+data/raw/
+data/index.staging/
+data/*.staging/
+
+# Dev / CI / editor (not needed at runtime)
+.git/
+.github/
+.cursor/
+.vscode/
+.idea/
+tests/
+docs/
+*.md
+!README.md
+grievances/
+
+# OS
+.DS_Store

@@ -1,0 +1,23 @@
+{
+  "authority": "REFERENCE",
+  "content_file": "content.md",
+  "content_hash": "faf27a9ca3b34f8ec44674580575c05359fcc791d00cdae1e955ee6b04d43e88",
+  "doc_type": "scheme_page",
+  "fetched_at": "2026-12-27",
+  "parser": "html",
+  "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+  "scheme_ids": [
+    "hdfc-silver-etf-fof-direct-growth"
+  ],
+  "source_id": "groww-hdfc-silver-etf-fof",
+  "text_hash": "183126d191902d320a17de8ec82c8dcff6fe0790927495440d99bc61414a5eb4",
+  "title": "HDFC Silver ETF FoF Direct Growth - NAV, Mutual Fund Performance & Portfolio",
+  "topics": [
+    "expense_ratio",
+    "exit_load",
+    "min_sip",
+    "riskometer",
+    "benchmark"
+  ],
+  "url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
+}

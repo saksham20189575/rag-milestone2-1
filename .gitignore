@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Ephemeral raw HTML/PDF snapshots (re-fetched by daily ingest; do not commit)
+data/raw/
+
+# Staging index dir created during rebuild-then-swap (never commit)
+data/index.staging/
+data/*.staging/
+
+# Processed Markdown, topic chunks, and live indexes ARE tracked so clones and
+# the daily GitHub Actions job can ship a fresh corpus without a local rebuild.
+# (See .github/workflows/daily-ingest.yml)
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing & linting caches
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
