@@ -1,8 +1,8 @@
 +8.62%
 3Y annualised
--0.84% 1D
-NAV: 24 Dec '26
-₹20.09
++0.39% 1D
+NAV: 28 Dec '26
+₹20.17
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -158,13 +158,13 @@ from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +17.39% | +17.66% | 14,021.18 |
-| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +8.56% | +15.60% | 4,930.88 |
-| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +2.57% | +13.10% | 33,544.12 |
-| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +0.82% | +10.99% | 58,200.05 |
-| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +3.33% | +10.65% | 19,469.49 |
+| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +17.83% | +17.40% | 14,021.18 |
+| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +9.37% | +15.40% | 4,930.88 |
+| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +2.97% | +12.45% | 33,544.12 |
+| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +1.25% | +10.54% | 58,200.05 |
+| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +3.65% | +10.19% | 19,469.49 |
 | Compare | | | | |
-HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹20.09.
+HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹20.17.
 The HDFC Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ;
 The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.
@@ -324,9 +324,9 @@ Fund benchmarkNifty 500 Multicap 50:25:25 Total Return Index
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +17.39% | +17.66% | 14,021.18 |
-| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +8.56% | +15.60% | 4,930.88 |
-| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +2.57% | +13.10% | 33,544.12 |
-| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +0.82% | +10.99% | 58,200.05 |
-| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +3.33% | +10.65% | 19,469.49 |
+| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +17.83% | +17.40% | 14,021.18 |
+| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +9.37% | +15.40% | 4,930.88 |
+| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +2.97% | +12.45% | 33,544.12 |
+| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +1.25% | +10.54% | 58,200.05 |
+| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +3.65% | +10.19% | 19,469.49 |
 | Compare | | | | |

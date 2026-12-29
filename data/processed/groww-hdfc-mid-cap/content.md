@@ -1,8 +1,8 @@
 +13.38%
 3Y annualised
--1.04% 1D
-NAV: 24 Dec '26
-₹230.81
++0.31% 1D
+NAV: 28 Dec '26
+₹231.53
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -115,13 +115,13 @@ from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +16.93% | +22.88% | 18,790.41 |
-| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +18.70% | +19.60% | 18,512.78 |
-| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +11.11% | +17.72% | 8,759.60 |
+| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +17.95% | +22.76% | 18,790.41 |
+| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +19.34% | +19.12% | 18,512.78 |
+| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +12.02% | +17.53% | 8,759.60 |
 | Select Edelweiss Mid Cap Direct Plan Growth to compare | Edelweiss Mid Cap Direct Plan Growth | +2.96% | +15.53% | 20,753.35 |
-| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.21% | +12.92% | 53,832.19 |
+| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.79% | +12.44% | 53,832.19 |
 | Compare | | | | |
-HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹230.81.
+HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹231.53.
 The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ;
 The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.
@@ -238,9 +238,9 @@ Fund benchmarkNIFTY Midcap 150 Total Return Index
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +16.93% | +22.88% | 18,790.41 |
-| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +18.70% | +19.60% | 18,512.78 |
-| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +11.11% | +17.72% | 8,759.60 |
+| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +17.95% | +22.76% | 18,790.41 |
+| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +19.34% | +19.12% | 18,512.78 |
+| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +12.02% | +17.53% | 8,759.60 |
 | Select Edelweiss Mid Cap Direct Plan Growth to compare | Edelweiss Mid Cap Direct Plan Growth | +2.96% | +15.53% | 20,753.35 |
-| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.21% | +12.92% | 53,832.19 |
+| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.79% | +12.44% | 53,832.19 |
 | Compare | | | | |
