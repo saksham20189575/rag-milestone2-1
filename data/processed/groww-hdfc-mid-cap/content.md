@@ -1,8 +1,8 @@
-+13.38%
++12.94%
 3Y annualised
-+0.31% 1D
-NAV: 28 Dec '26
-₹231.53
+-0.25% 1D
+NAV: 29 Dec '26
+₹230.96
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -15,13 +15,13 @@ Monthly investment
 ₹5,000
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹61,950 | | +3.25% |
-| 3 years | ₹1,80,000 | ₹2,02,195 | | +12.33% |
-| 5 years | ₹3,00,000 | ₹4,47,586 | | +49.20% |
-| 10 years | ₹6,00,000 | ₹16,03,306 | | +167.22% |
+| 1 year | ₹60,000 | ₹62,076 | | +3.46% |
+| 3 years | ₹1,80,000 | ₹2,02,650 | | +12.58% |
+| 5 years | ₹3,00,000 | ₹4,48,119 | | +49.37% |
+| 10 years | ₹6,00,000 | ₹16,05,015 | | +167.50% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
-| Repo | Unspecified | Repo | 6.04% |
+| Repo | Unspecified | Govt. Bond | 6.04% |
 | The Federal Bank Ltd | Financial | Equity | 4.39% |
 | AU Small Finance Bank Ltd | Financial | Equity | 3.76% |
 | Max Financial Services Ltd | Financial | Equity | 3.40% |
@@ -98,7 +98,7 @@ Monthly investment
 | Billionbrains Garage Ventures Ltd. | Financial | Equity | 0.12% |
 | Dhanuka Agritech Ltd | Materials | Equity | 0.09% |
 | Jagran Prakashan Ltd | Industrials | Equity | 0.01% |
-| Net Payables | Unspecified | Net Payables | -0.06% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.06% |
 - Min. for 1st investment
  ₹100
 - Min. for 2nd investment
@@ -107,7 +107,7 @@ Monthly investment
  ₹100
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +13.4% | +19.3% | +18.3% | +19.6% |
+| Fund returns | +12.9% | +19.0% | +18.3% | +19.6% |
 | Category average (Equity Mid Cap) | +12.0% | +15.5% | +17.5% | +18.2% |
 | Rank (Equity Mid Cap) | 13 | 4 | 8 | -- |
 Exit load of 1% if redeemed within 1 year.
@@ -115,13 +115,13 @@ from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +17.95% | +22.76% | 18,790.41 |
-| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +19.34% | +19.12% | 18,512.78 |
-| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +12.02% | +17.53% | 8,759.60 |
-| Select Edelweiss Mid Cap Direct Plan Growth to compare | Edelweiss Mid Cap Direct Plan Growth | +2.96% | +15.53% | 20,753.35 |
-| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.79% | +12.44% | 53,832.19 |
+| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +18.51% | +22.42% | 18,790.41 |
+| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +20.18% | +18.91% | 18,512.78 |
+| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +12.51% | +17.31% | 8,759.60 |
+| Select Edelweiss Mid Cap Direct Plan Growth to compare | Edelweiss Mid Cap Direct Plan Growth | +3.81% | +15.11% | 20,753.35 |
+| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.90% | +12.03% | 53,832.19 |
 | Compare | | | | |
-HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹231.53.
+HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 29 Dec 2026 is ₹230.96.
 The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ;
 The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.
@@ -143,14 +143,14 @@ Fund benchmarkNIFTY Midcap 150 Total Return Index
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹61,950 | | + 3.25 % |
-| 3 years | ₹1,80,000 | ₹2,02,195 | | + 12.33 % |
-| 5 years | ₹3,00,000 | ₹4,47,586 | | + 49.20 % |
-| 10 years | ₹6,00,000 | ₹16,03,306 | | + 167.22 % |
+| 1 year | ₹60,000 | ₹62,076 | | + 3.46 % |
+| 3 years | ₹1,80,000 | ₹2,02,650 | | + 12.58 % |
+| 5 years | ₹3,00,000 | ₹4,48,119 | | + 49.37 % |
+| 10 years | ₹6,00,000 | ₹16,05,015 | | + 167.50 % |
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
-| Repo | Unspecified | Repo | 6.04% |
+| Repo | Unspecified | Govt. Bond | 6.04% |
 | The Federal Bank Ltd | Financial | Equity | 4.39% |
 | AU Small Finance Bank Ltd | Financial | Equity | 3.76% |
 | Max Financial Services Ltd | Financial | Equity | 3.40% |
@@ -227,20 +227,20 @@ Fund benchmarkNIFTY Midcap 150 Total Return Index
 | Billionbrains Garage Ventures Ltd. | Financial | Equity | 0.12% |
 | Dhanuka Agritech Ltd | Materials | Equity | 0.09% |
 | Jagran Prakashan Ltd | Industrials | Equity | 0.01% |
-| Net Payables | Unspecified | Net Payables | -0.06% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.06% |
 | See All | | | |
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +13.4% | +19.3% | +18.3% | +19.6% |
+| Fund returns | +12.9% | +19.0% | +18.3% | +19.6% |
 | Category average ( Equity Mid Cap ) | +12.0% | +15.5% | +17.5% | +18.2% |
 | Rank ( Equity Mid Cap ) | 13 | 4 | 8 | -- |
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +17.95% | +22.76% | 18,790.41 |
-| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +19.34% | +19.12% | 18,512.78 |
-| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +12.02% | +17.53% | 8,759.60 |
-| Select Edelweiss Mid Cap Direct Plan Growth to compare | Edelweiss Mid Cap Direct Plan Growth | +2.96% | +15.53% | 20,753.35 |
-| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.79% | +12.44% | 53,832.19 |
+| Select Invesco India Mid Cap Fund Direct Growth to compare | Invesco India Mid Cap Fund Direct Growth | +18.51% | +22.42% | 18,790.41 |
+| Select HSBC Midcap Fund Direct Growth to compare | HSBC Midcap Fund Direct Growth | +20.18% | +18.91% | 18,512.78 |
+| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | WhiteOak Capital Mid Cap Fund Direct Growth | +12.51% | +17.31% | 8,759.60 |
+| Select Edelweiss Mid Cap Direct Plan Growth to compare | Edelweiss Mid Cap Direct Plan Growth | +3.81% | +15.11% | 20,753.35 |
+| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | Nippon India Growth Mid Cap Fund Direct Growth | +5.90% | +12.03% | 53,832.19 |
 | Compare | | | | |
