@@ -1,8 +1,8 @@
-+6.72%
++6.39%
 3Y annualised
--0.39% 1D
-NAV: 29 Dec '26
-₹1,273.38
+-0.73% 1D
+NAV: 30 Dec '26
+₹1,264.07
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -15,10 +15,10 @@ Monthly investment
 ₹5,000
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹62,774 | | +4.62% |
-| 3 years | ₹1,80,000 | ₹1,92,429 | | +6.91% |
-| 5 years | ₹3,00,000 | ₹3,82,806 | | +27.60% |
-| 10 years | ₹6,00,000 | ₹11,59,769 | | +93.29% |
+| 1 year | ₹60,000 | ₹62,143 | | +3.57% |
+| 3 years | ₹1,80,000 | ₹1,90,324 | | +5.74% |
+| 5 years | ₹3,00,000 | ₹3,78,393 | | +26.13% |
+| 10 years | ₹6,00,000 | ₹11,46,416 | | +91.07% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
 | ICICI Bank Ltd | Financial | Equity | 10.36% |
@@ -41,7 +41,7 @@ Monthly investment
 | Mankind Pharma Ltd. | Healthcare | Equity | 1.79% |
 | NTPC Ltd | Energy & Utilities | Equity | 1.79% |
 | Tata Motors Ltd | Industrials | Equity | 1.76% |
-| Repo | Unspecified | Repo | 1.71% |
+| Repo | Unspecified | Govt. Bond | 1.71% |
 | United Spirits Ltd | Consumer Staples | Equity | 1.68% |
 | Max Healthcare Institute Ltd | Healthcare | Equity | 1.67% |
 | ICICI Prudential Asset Management Company Ltd. | Financial | Equity | 1.58% |
@@ -64,13 +64,13 @@ Monthly investment
 | CG Power & Industrial Solutions Ltd | Industrials | Equity | 0.53% |
 | Hitachi Energy India Ltd | Industrials | Equity | 0.52% |
 | Bharat Electronics Ltd | Industrials | Equity | 0.49% |
-| GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100 | Entities | GOI Securities | 0.45% |
+| GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100 | Entities | Govt. Bond | 0.45% |
 | Jio Platforms Ltd | Technology | Equity | 0.45% |
 | DLF Ltd | Real Estate | Equity | 0.41% |
 | Tata Motors Ltd | Consumer Discretionary | Equity | 0.33% |
 | Billionbrains Garage Ventures Ltd. | Financial | Equity | 0.31% |
 | Cummins India Ltd | Industrials | Equity | 0.24% |
-| Net Payables | Unspecified | Net Payables | -0.10% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.10% |
 - Min. for 1st investment
  ₹100
 - Min. for 2nd investment
@@ -79,21 +79,21 @@ Monthly investment
  ₹100
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +6.7% | +12.2% | +13.7% | +13.1% |
+| Fund returns | +6.4% | +12.0% | +13.4% | +13.0% |
 | Category average (Equity Large Cap) | +8.9% | +11.0% | +13.8% | +13.0% |
-| Rank (Equity Large Cap) | 55 | 9 | 14 | -- |
+| Rank (Equity Large Cap) | 53 | 8 | 12 | -- |
 Exit load of 1% if redeemed within 1 year
 from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.45% | +12.42% | 2,355.46 |
-| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +5.96% | +11.37% | 2,473.86 |
-| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +1.33% | +9.77% | 59,236.23 |
-| Select DSP Large Cap Fund Direct Growth to compare | DSP Large Cap Fund Direct Growth | -0.64% | +9.48% | 7,740.28 |
-| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | +0.31% | +6.72% | 41,863.23 |
+| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.32% | +12.16% | 2,355.46 |
+| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +5.41% | +11.17% | 2,473.86 |
+| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +0.64% | +9.46% | 59,236.23 |
+| Select DSP Large Cap Fund Direct Growth to compare | DSP Large Cap Fund Direct Growth | -1.20% | +9.21% | 7,740.28 |
+| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | -0.42% | +6.39% | 41,863.23 |
 | Compare | | | | |
-HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 29 Dec 2026 is ₹1,273.38.
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹1,264.07.
 The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ;
 The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.
@@ -115,10 +115,10 @@ Fund benchmarkNIFTY 100 Total Return Index
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹62,774 | | + 4.62 % |
-| 3 years | ₹1,80,000 | ₹1,92,429 | | + 6.91 % |
-| 5 years | ₹3,00,000 | ₹3,82,806 | | + 27.60 % |
-| 10 years | ₹6,00,000 | ₹11,59,769 | | + 93.29 % |
+| 1 year | ₹60,000 | ₹62,143 | | + 3.57 % |
+| 3 years | ₹1,80,000 | ₹1,90,324 | | + 5.74 % |
+| 5 years | ₹3,00,000 | ₹3,78,393 | | + 26.13 % |
+| 10 years | ₹6,00,000 | ₹11,46,416 | | + 91.07 % |
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ Fund benchmarkNIFTY 100 Total Return Index
 | Mankind Pharma Ltd. | Healthcare | Equity | 1.79% |
 | NTPC Ltd | Energy & Utilities | Equity | 1.79% |
 | Tata Motors Ltd | Industrials | Equity | 1.76% |
-| Repo | Unspecified | Repo | 1.71% |
+| Repo | Unspecified | Govt. Bond | 1.71% |
 | United Spirits Ltd | Consumer Staples | Equity | 1.68% |
 | Max Healthcare Institute Ltd | Healthcare | Equity | 1.67% |
 | ICICI Prudential Asset Management Company Ltd. | Financial | Equity | 1.58% |
@@ -165,26 +165,26 @@ Fund benchmarkNIFTY 100 Total Return Index
 | CG Power & Industrial Solutions Ltd | Industrials | Equity | 0.53% |
 | Hitachi Energy India Ltd | Industrials | Equity | 0.52% |
 | Bharat Electronics Ltd | Industrials | Equity | 0.49% |
-| GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100 | Entities | GOI Securities | 0.45% |
+| GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100 | Entities | Govt. Bond | 0.45% |
 | Jio Platforms Ltd | Technology | Equity | 0.45% |
 | DLF Ltd | Real Estate | Equity | 0.41% |
 | Tata Motors Ltd | Consumer Discretionary | Equity | 0.33% |
 | Billionbrains Garage Ventures Ltd. | Financial | Equity | 0.31% |
 | Cummins India Ltd | Industrials | Equity | 0.24% |
-| Net Payables | Unspecified | Net Payables | -0.10% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.10% |
 | See All | | | |
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +6.7% | +12.2% | +13.7% | +13.1% |
+| Fund returns | +6.4% | +12.0% | +13.4% | +13.0% |
 | Category average ( Equity Large Cap ) | +8.9% | +11.0% | +13.8% | +13.0% |
-| Rank ( Equity Large Cap ) | 55 | 9 | 14 | -- |
+| Rank ( Equity Large Cap ) | 53 | 8 | 12 | -- |
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.45% | +12.42% | 2,355.46 |
-| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +5.96% | +11.37% | 2,473.86 |
-| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +1.33% | +9.77% | 59,236.23 |
-| Select DSP Large Cap Fund Direct Growth to compare | DSP Large Cap Fund Direct Growth | -0.64% | +9.48% | 7,740.28 |
-| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | +0.31% | +6.72% | 41,863.23 |
+| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.32% | +12.16% | 2,355.46 |
+| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +5.41% | +11.17% | 2,473.86 |
+| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +0.64% | +9.46% | 59,236.23 |
+| Select DSP Large Cap Fund Direct Growth to compare | DSP Large Cap Fund Direct Growth | -1.20% | +9.21% | 7,740.28 |
+| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | -0.42% | +6.39% | 41,863.23 |
 | Compare | | | | |

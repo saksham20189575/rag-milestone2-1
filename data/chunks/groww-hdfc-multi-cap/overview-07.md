@@ -1,3 +1,3 @@
 [Scheme: HDFC Multi Cap Fund Direct Growth | Source: REFERENCE | Topic: overview]
-HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management (AUM) of ₹21,151.56 Cr and the Latest NAV as of 29 Dec 2026 is ₹20.15.
+HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management (AUM) of ₹21,151.56 Cr and the Latest NAV as of 30 Dec 2026 is ₹19.94.
 The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.

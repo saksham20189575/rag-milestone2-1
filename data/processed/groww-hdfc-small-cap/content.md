@@ -1,8 +1,8 @@
-+6.38%
++5.69%
 3Y annualised
--0.23% 1D
-NAV: 29 Dec '26
-₹154.59
+-1.00% 1D
+NAV: 30 Dec '26
+₹153.04
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -15,13 +15,13 @@ Monthly investment
 ₹5,000
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹60,447 | | +0.74% |
-| 3 years | ₹1,80,000 | ₹1,85,248 | | +2.92% |
-| 5 years | ₹3,00,000 | ₹3,89,045 | | +29.68% |
-| 10 years | ₹6,00,000 | ₹14,24,729 | | +137.45% |
+| 1 year | ₹60,000 | ₹59,810 | | -0.32% |
+| 3 years | ₹1,80,000 | ₹1,83,062 | | +1.70% |
+| 5 years | ₹3,00,000 | ₹3,84,195 | | +28.07% |
+| 10 years | ₹6,00,000 | ₹14,06,690 | | +134.45% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
-| Repo | Unspecified | Repo | 8.99% |
+| Repo | Unspecified | Govt. Bond | 8.99% |
 | Firstsource Solutions Ltd | Industrials | Equity | 4.00% |
 | Aster DM Healthcare Ltd | Healthcare | Equity | 3.70% |
 | Gabriel India Ltd | Consumer Discretionary | Equity | 3.41% |
@@ -110,7 +110,7 @@ Monthly investment
 | Carborundum Universal Ltd | Materials | Equity | 0.16% |
 | Finolex Cables Ltd | Industrials | Equity | 0.12% |
 | TCI Express Ltd | Industrials | Equity | 0.04% |
-| Net Payables | Unspecified | Net Payables | -0.08% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.08% |
 - Min. for 1st investment
  ₹100
 - Min. for 2nd investment
@@ -119,21 +119,21 @@ Monthly investment
  ₹100
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +6.4% | +13.3% | +18.1% | +17.7% |
+| Fund returns | +5.7% | +13.0% | +17.7% | +17.6% |
 | Category average (Equity Small Cap) | +11.8% | +15.8% | +18.8% | +19.9% |
-| Rank (Equity Small Cap) | 35 | 19 | 7 | -- |
+| Rank (Equity Small Cap) | 35 | 16 | 7 | -- |
 Exit load of 1% if redeemed within 1 year
 from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.74% | +20.59% | 19,297.84 |
-| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +25.69% | +18.27% | 3,936.31 |
-| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +9.80% | +16.57% | 38,707.51 |
-| Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +12.52% | +10.55% | 35,265.52 |
-| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +10.16% | +10.04% | 82,507.19 |
+| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.39% | +20.34% | 19,297.84 |
+| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.88% | +17.86% | 3,936.31 |
+| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +8.53% | +15.99% | 38,707.51 |
+| Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +11.04% | +10.07% | 35,265.52 |
+| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +8.93% | +9.53% | 82,507.19 |
 | Compare | | | | |
-HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 29 Dec 2026 is ₹154.59.
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹153.04.
 The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ;
 The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.
@@ -155,14 +155,14 @@ Fund benchmarkBSE 250 SmallCap Total Return Index
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹60,447 | | + 0.74 % |
-| 3 years | ₹1,80,000 | ₹1,85,248 | | + 2.92 % |
-| 5 years | ₹3,00,000 | ₹3,89,045 | | + 29.68 % |
-| 10 years | ₹6,00,000 | ₹14,24,729 | | + 137.45 % |
+| 1 year | ₹60,000 | ₹59,810 | | -0.32 % |
+| 3 years | ₹1,80,000 | ₹1,83,062 | | + 1.70 % |
+| 5 years | ₹3,00,000 | ₹3,84,195 | | + 28.07 % |
+| 10 years | ₹6,00,000 | ₹14,06,690 | | + 134.45 % |
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
-| Repo | Unspecified | Repo | 8.99% |
+| Repo | Unspecified | Govt. Bond | 8.99% |
 | Firstsource Solutions Ltd | Industrials | Equity | 4.00% |
 | Aster DM Healthcare Ltd | Healthcare | Equity | 3.70% |
 | Gabriel India Ltd | Consumer Discretionary | Equity | 3.41% |
@@ -251,20 +251,20 @@ Fund benchmarkBSE 250 SmallCap Total Return Index
 | Carborundum Universal Ltd | Materials | Equity | 0.16% |
 | Finolex Cables Ltd | Industrials | Equity | 0.12% |
 | TCI Express Ltd | Industrials | Equity | 0.04% |
-| Net Payables | Unspecified | Net Payables | -0.08% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.08% |
 | See All | | | |
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +6.4% | +13.3% | +18.1% | +17.7% |
+| Fund returns | +5.7% | +13.0% | +17.7% | +17.6% |
 | Category average ( Equity Small Cap ) | +11.8% | +15.8% | +18.8% | +19.9% |
-| Rank ( Equity Small Cap ) | 35 | 19 | 7 | -- |
+| Rank ( Equity Small Cap ) | 35 | 16 | 7 | -- |
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.74% | +20.59% | 19,297.84 |
-| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +25.69% | +18.27% | 3,936.31 |
-| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +9.80% | +16.57% | 38,707.51 |
-| Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +12.52% | +10.55% | 35,265.52 |
-| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +10.16% | +10.04% | 82,507.19 |
+| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.39% | +20.34% | 19,297.84 |
+| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.88% | +17.86% | 3,936.31 |
+| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +8.53% | +15.99% | 38,707.51 |
+| Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +11.04% | +10.07% | 35,265.52 |
+| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +8.93% | +9.53% | 82,507.19 |
 | Compare | | | | |

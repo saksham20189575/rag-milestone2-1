@@ -1,8 +1,8 @@
-+8.21%
++7.71%
 3Y annualised
--0.09% 1D
-NAV: 29 Dec '26
-₹20.15
+-1.04% 1D
+NAV: 30 Dec '26
+₹19.94
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -15,10 +15,10 @@ Monthly investment
 ₹5,000
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 6 months | ₹30,000 | ₹30,592 | | +1.97% |
-| 1 year | ₹60,000 | ₹62,223 | | +3.71% |
-| 3 years | ₹1,80,000 | ₹1,91,525 | | +6.40% |
-| 5 years | ₹3,00,000 | ₹4,03,837 | | +34.61% |
+| 6 months | ₹30,000 | ₹30,330 | | +1.10% |
+| 1 year | ₹60,000 | ₹61,600 | | +2.67% |
+| 3 years | ₹1,80,000 | ₹1,89,426 | | +5.24% |
+| 5 years | ₹3,00,000 | ₹3,99,202 | | +33.07% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
 | HDFC Bank Ltd | Financial | Equity | 4.46% |
@@ -33,7 +33,7 @@ Monthly investment
 | NTPC Ltd | Energy & Utilities | Equity | 1.74% |
 | ICICI Lombard General Insurance Company Ltd | Financial | Equity | 1.46% |
 | Mahindra & Mahindra Ltd | Consumer Discretionary | Equity | 1.45% |
-| Repo | Unspecified | Repo | 1.42% |
+| Repo | Unspecified | Govt. Bond | 1.42% |
 | Alkem Laboratories Ltd | Healthcare | Equity | 1.38% |
 | PNB Housing Finance Ltd | Financial | Equity | 1.32% |
 | Maruti Suzuki India Ltd | Consumer Discretionary | Equity | 1.31% |
@@ -112,7 +112,7 @@ Monthly investment
 | Birla Corporation Ltd | Materials | Equity | 0.45% |
 | Whirlpool Of India Ltd | Consumer Discretionary | Equity | 0.45% |
 | BSE Ltd | Financial | Equity | 0.44% |
-| Embassy Office Parks REIT | Real Estate | Real Estate Investment Trusts | 0.44% |
+| Embassy Office Parks REIT | Real Estate | REITs | 0.44% |
 | Vedanta Aluminium Metal Ltd | Materials | Equity | 0.44% |
 | Eris Lifesciences Ltd | Healthcare | Equity | 0.42% |
 | Rubicon Research Ltd. | Healthcare | Equity | 0.42% |
@@ -130,7 +130,7 @@ Monthly investment
 | Carborundum Universal Ltd | Materials | Equity | 0.29% |
 | Shiprocket Ltd. | Technology | Equity | 0.29% |
 | Greenply Industries Ltd | Materials | Equity | 0.27% |
-| GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 | Entities | GOI Securities | 0.23% |
+| GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 | Entities | Govt. Bond | 0.23% |
 | INDO-MIM Ltd. | Industrials | Equity | 0.22% |
 | Dr. Reddy's Laboratories Ltd | Healthcare | Equity | 0.19% |
 | BEML Ltd | Industrials | Equity | 0.18% |
@@ -141,7 +141,7 @@ Monthly investment
 | Symphony Ltd | Consumer Discretionary | Equity | 0.09% |
 | HD Fire Protect Ltd. | Industrials | Equity | 0.09% |
 | Cera Sanitaryware Ltd | Industrials | Equity | 0.07% |
-| Net Payables | Unspecified | Net Payables | -0.15% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.15% |
 - Min. for 1st investment
  ₹100
 - Min. for 2nd investment
@@ -150,21 +150,21 @@ Monthly investment
  ₹100
 | Name | 1Y | 3Y | 5Y | All |
 |---|---|---|---|---|
-| Fund returns | +0.4% | +8.2% | +15.1% | +14.9% |
+| Fund returns | -0.1% | +7.7% | +14.8% | +14.6% |
 | Category average (Equity Multi Cap) | +7.5% | +12.4% | +15.2% | +19.0% |
-| Rank (Equity Multi Cap) | 36 | 21 | 6 | -- |
+| Rank (Equity Multi Cap) | 35 | 21 | 6 | -- |
 Exit load of 1% if redeemed within 1 year.
 from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +18.46% | +17.22% | 14,021.18 |
-| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +9.81% | +15.17% | 4,930.88 |
-| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +2.97% | +12.45% | 33,544.12 |
-| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +1.55% | +10.34% | 58,200.05 |
-| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +3.59% | +9.95% | 19,469.49 |
+| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +18.07% | +17.00% | 14,021.18 |
+| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +9.08% | +14.83% | 4,930.88 |
+| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +1.98% | +11.94% | 33,544.12 |
+| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +0.89% | +9.98% | 58,200.05 |
+| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +2.10% | +9.38% | 19,469.49 |
 | Compare | | | | |
-HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 29 Dec 2026 is ₹20.15.
+HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹19.94.
 The HDFC Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ;
 The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.
@@ -186,10 +186,10 @@ Fund benchmarkNifty 500 Multicap 50:25:25 Total Return Index
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 6 months | ₹30,000 | ₹30,592 | | + 1.97 % |
-| 1 year | ₹60,000 | ₹62,223 | | + 3.71 % |
-| 3 years | ₹1,80,000 | ₹1,91,525 | | + 6.40 % |
-| 5 years | ₹3,00,000 | ₹4,03,837 | | + 34.61 % |
+| 6 months | ₹30,000 | ₹30,330 | | + 1.10 % |
+| 1 year | ₹60,000 | ₹61,600 | | + 2.67 % |
+| 3 years | ₹1,80,000 | ₹1,89,426 | | + 5.24 % |
+| 5 years | ₹3,00,000 | ₹3,99,202 | | + 33.07 % |
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Fund benchmarkNifty 500 Multicap 50:25:25 Total Return Index
 | NTPC Ltd | Energy & Utilities | Equity | 1.74% |
 | ICICI Lombard General Insurance Company Ltd | Financial | Equity | 1.46% |
 | Mahindra & Mahindra Ltd | Consumer Discretionary | Equity | 1.45% |
-| Repo | Unspecified | Repo | 1.42% |
+| Repo | Unspecified | Govt. Bond | 1.42% |
 | Alkem Laboratories Ltd | Healthcare | Equity | 1.38% |
 | PNB Housing Finance Ltd | Financial | Equity | 1.32% |
 | Maruti Suzuki India Ltd | Consumer Discretionary | Equity | 1.31% |
@@ -284,7 +284,7 @@ Fund benchmarkNifty 500 Multicap 50:25:25 Total Return Index
 | Birla Corporation Ltd | Materials | Equity | 0.45% |
 | Whirlpool Of India Ltd | Consumer Discretionary | Equity | 0.45% |
 | BSE Ltd | Financial | Equity | 0.44% |
-| Embassy Office Parks REIT | Real Estate | Real Estate Investment Trusts | 0.44% |
+| Embassy Office Parks REIT | Real Estate | REITs | 0.44% |
 | Vedanta Aluminium Metal Ltd | Materials | Equity | 0.44% |
 | Eris Lifesciences Ltd | Healthcare | Equity | 0.42% |
 | Rubicon Research Ltd. | Healthcare | Equity | 0.42% |
@@ -302,7 +302,7 @@ Fund benchmarkNifty 500 Multicap 50:25:25 Total Return Index
 | Carborundum Universal Ltd | Materials | Equity | 0.29% |
 | Shiprocket Ltd. | Technology | Equity | 0.29% |
 | Greenply Industries Ltd | Materials | Equity | 0.27% |
-| GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 | Entities | GOI Securities | 0.23% |
+| GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 | Entities | Govt. Bond | 0.23% |
 | INDO-MIM Ltd. | Industrials | Equity | 0.22% |
 | Dr. Reddy's Laboratories Ltd | Healthcare | Equity | 0.19% |
 | BEML Ltd | Industrials | Equity | 0.18% |
@@ -313,20 +313,20 @@ Fund benchmarkNifty 500 Multicap 50:25:25 Total Return Index
 | Symphony Ltd | Consumer Discretionary | Equity | 0.09% |
 | HD Fire Protect Ltd. | Industrials | Equity | 0.09% |
 | Cera Sanitaryware Ltd | Industrials | Equity | 0.07% |
-| Net Payables | Unspecified | Net Payables | -0.15% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.15% |
 | See All | | | |
 
 | Name | 1Y | 3Y | 5Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +0.4% | +8.2% | +15.1% | +14.9% |
+| Fund returns | -0.1% | +7.7% | +14.8% | +14.6% |
 | Category average ( Equity Multi Cap ) | +7.5% | +12.4% | +15.2% | +19.0% |
-| Rank ( Equity Multi Cap ) | 36 | 21 | 6 | -- |
+| Rank ( Equity Multi Cap ) | 35 | 21 | 6 | -- |
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +18.46% | +17.22% | 14,021.18 |
-| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +9.81% | +15.17% | 4,930.88 |
-| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +2.97% | +12.45% | 33,544.12 |
-| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +1.55% | +10.34% | 58,200.05 |
-| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +3.59% | +9.95% | 19,469.49 |
+| Select Axis Multicap Fund Direct Growth to compare | Axis Multicap Fund Direct Growth | +18.07% | +17.00% | 14,021.18 |
+| Select WhiteOak Capital Multi Cap Fund Direct Growth to compare | WhiteOak Capital Multi Cap Fund Direct Growth | +9.08% | +14.83% | 4,930.88 |
+| Select Kotak Multi Cap Fund Direct Growth to compare | Kotak Multi Cap Fund Direct Growth | +1.98% | +11.94% | 33,544.12 |
+| Select Nippon India Multi Cap Fund Direct Growth to compare | Nippon India Multi Cap Fund Direct Growth | +0.89% | +9.98% | 58,200.05 |
+| Select ICICI Prudential Multi Cap Fund Direct Growth to compare | ICICI Prudential Multi Cap Fund Direct Growth | +2.10% | +9.38% | 19,469.49 |
 | Compare | | | | |
