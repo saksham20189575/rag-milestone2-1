@@ -1,8 +1,8 @@
 +23.41%
 3Y annualised
--3.19% 1D
-NAV: 30 Dec '26
-₹23.76
++2.15% 1D
+NAV: 31 Dec '26
+₹24.27
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -32,13 +32,13 @@ Monthly investment
  ₹100
 | Name | 6M | 1Y | 3Y | All |
 |---|---|---|---|---|
-| Fund returns | -35.5% | -37.3% | +23.4% | +23.3% |
+| Fund returns | -34.1% | -36.4% | +23.4% | +23.3% |
 | Category average (Commodities Silver) | -32.9% | -30.1% | +25.2% | +19.2% |
 | Rank (Commodities Silver) | -- | 8 | 4 | -- |
 Exit load of 1%, if redeemed within 15 days.
 from July 1st 2020
 If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.
-HDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹23.76.
+HDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹24.27.
 The HDFC Silver ETF FoF Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 15 days.
 ;
 The scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF).
@@ -73,6 +73,6 @@ Fund benchmarkDomestic Price of Silver
 
 | Name | 6M | 1Y | 3Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | -35.5% | -37.3% | +23.4% | +23.3% |
+| Fund returns | -34.1% | -36.4% | +23.4% | +23.3% |
 | Category average ( Commodities Silver ) | -32.9% | -30.1% | +25.2% | +19.2% |
 | Rank ( Commodities Silver ) | -- | 8 | 4 | -- |
