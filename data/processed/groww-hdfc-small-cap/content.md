@@ -1,8 +1,8 @@
-+5.69%
++5.89%
 3Y annualised
-+0.58% 1D
-NAV: 31 Dec '26
-₹153.92
++0.02% 1D
+NAV: 01 Jan '27
+₹153.95
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -15,10 +15,10 @@ Monthly investment
 ₹5,000
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹59,810 | | -0.32% |
-| 3 years | ₹1,80,000 | ₹1,83,062 | | +1.70% |
-| 5 years | ₹3,00,000 | ₹3,84,195 | | +28.07% |
-| 10 years | ₹6,00,000 | ₹14,06,690 | | +134.45% |
+| 1 year | ₹60,000 | ₹60,104 | | +0.17% |
+| 3 years | ₹1,80,000 | ₹1,84,073 | | +2.26% |
+| 5 years | ₹3,00,000 | ₹3,86,240 | | +28.75% |
+| 10 years | ₹6,00,000 | ₹14,14,177 | | +135.70% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
 | Repo | Unspecified | Govt. Bond | 8.99% |
@@ -119,7 +119,7 @@ Monthly investment
  ₹100
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +5.7% | +12.8% | +17.7% | +17.6% |
+| Fund returns | +5.9% | +12.9% | +17.8% | +17.6% |
 | Category average (Equity Small Cap) | +11.8% | +15.8% | +18.8% | +19.9% |
 | Rank (Equity Small Cap) | 35 | 16 | 7 | -- |
 Exit load of 1% if redeemed within 1 year
@@ -127,13 +127,13 @@ from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.05% | +20.60% | 19,297.84 |
-| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.09% | +18.07% | 3,936.31 |
-| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +8.51% | +16.36% | 38,707.51 |
-| Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +10.93% | +10.53% | 35,265.52 |
-| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +8.74% | +9.84% | 82,507.19 |
+| Select Motilal Oswal Small Cap Fund Direct Growth to compare | Motilal Oswal Small Cap Fund Direct Growth | +24.78% | +20.85% | 8,870.47 |
+| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +27.12% | +20.43% | 19,297.84 |
+| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.48% | +17.97% | 3,936.31 |
+| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +8.52% | +16.33% | 38,707.51 |
+| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +8.86% | +9.69% | 82,507.19 |
 | Compare | | | | |
-HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹153.92.
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 01 Jan 2027 is ₹153.95.
 The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ;
 The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.
@@ -155,10 +155,10 @@ Fund benchmarkBSE 250 SmallCap Total Return Index
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹59,810 | | -0.32 % |
-| 3 years | ₹1,80,000 | ₹1,83,062 | | + 1.70 % |
-| 5 years | ₹3,00,000 | ₹3,84,195 | | + 28.07 % |
-| 10 years | ₹6,00,000 | ₹14,06,690 | | + 134.45 % |
+| 1 year | ₹60,000 | ₹60,104 | | + 0.17 % |
+| 3 years | ₹1,80,000 | ₹1,84,073 | | + 2.26 % |
+| 5 years | ₹3,00,000 | ₹3,86,240 | | + 28.75 % |
+| 10 years | ₹6,00,000 | ₹14,14,177 | | + 135.70 % |
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
@@ -256,15 +256,15 @@ Fund benchmarkBSE 250 SmallCap Total Return Index
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +5.7% | +12.8% | +17.7% | +17.6% |
+| Fund returns | +5.9% | +12.9% | +17.8% | +17.6% |
 | Category average ( Equity Small Cap ) | +11.8% | +15.8% | +18.8% | +19.9% |
 | Rank ( Equity Small Cap ) | 35 | 16 | 7 | -- |
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +28.05% | +20.60% | 19,297.84 |
-| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.09% | +18.07% | 3,936.31 |
-| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +8.51% | +16.36% | 38,707.51 |
-| Select Quant Small Cap Fund Direct Plan Growth to compare | Quant Small Cap Fund Direct Plan Growth | +10.93% | +10.53% | 35,265.52 |
-| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +8.74% | +9.84% | 82,507.19 |
+| Select Motilal Oswal Small Cap Fund Direct Growth to compare | Motilal Oswal Small Cap Fund Direct Growth | +24.78% | +20.85% | 8,870.47 |
+| Select Invesco India Small Cap Fund Direct Growth to compare | Invesco India Small Cap Fund Direct Growth | +27.12% | +20.43% | 19,297.84 |
+| Select ITI Small Cap Fund Direct Growth to compare | ITI Small Cap Fund Direct Growth | +24.48% | +17.97% | 3,936.31 |
+| Select Bandhan Small Cap Fund Direct Growth to compare | Bandhan Small Cap Fund Direct Growth | +8.52% | +16.33% | 38,707.51 |
+| Select Nippon India Small Cap Fund Direct Growth to compare | Nippon India Small Cap Fund Direct Growth | +8.86% | +9.69% | 82,507.19 |
 | Compare | | | | |

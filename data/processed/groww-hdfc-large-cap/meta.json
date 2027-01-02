@@ -1,16 +1,16 @@
 {
   "authority": "REFERENCE",
   "content_file": "content.md",
-  "content_hash": "17b603ad7aaa324de977d56666139d6009f6f2b4f13f395b289fc5399d3c3980",
+  "content_hash": "9dc5725ee32efb01ce73ac1037b0b9bcd35603783169d6cdcf621d0887dd31c1",
   "doc_type": "scheme_page",
-  "fetched_at": "2027-01-01",
+  "fetched_at": "2027-01-02",
   "parser": "html",
   "scheme_id": "hdfc-large-cap-fund-direct-growth",
   "scheme_ids": [
     "hdfc-large-cap-fund-direct-growth"
   ],
   "source_id": "groww-hdfc-large-cap",
-  "text_hash": "1ec19f59230dd812b268ae8d5f29c7e3e7eee21e1b7490907aee988447aa832e",
+  "text_hash": "66fae382223c3eb783da1f5bfcfec07002ece36828c43c9feda8b876c499ff12",
   "title": "HDFC Large Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
   "topics": [
     "expense_ratio",

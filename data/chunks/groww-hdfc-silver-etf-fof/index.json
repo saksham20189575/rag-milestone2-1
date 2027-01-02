@@ -4,7 +4,7 @@
     {
       "authority": "REFERENCE",
       "chunk_id": "groww-hdfc-silver-etf-fof#expense_ratio-01",
-      "fetched_at": "2027-01-01",
+      "fetched_at": "2027-01-02",
       "file": "expense_ratio-01.md",
       "scheme_id": "hdfc-silver-etf-fof-direct-growth",
       "section_title": "expense_ratio",
@@ -18,7 +18,7 @@
     {
       "authority": "REFERENCE",
       "chunk_id": "groww-hdfc-silver-etf-fof#fund_size-02",
-      "fetched_at": "2027-01-01",
+      "fetched_at": "2027-01-02",
       "file": "fund_size-02.md",
       "scheme_id": "hdfc-silver-etf-fof-direct-growth",
       "section_title": "fund_size",
@@ -32,7 +32,7 @@
     {
       "authority": "REFERENCE",
       "chunk_id": "groww-hdfc-silver-etf-fof#exit_load-03",
-      "fetched_at": "2027-01-01",
+      "fetched_at": "2027-01-02",
       "file": "exit_load-03.md",
       "scheme_id": "hdfc-silver-etf-fof-direct-growth",
       "section_title": "exit_load",
@@ -46,7 +46,7 @@
     {
       "authority": "REFERENCE",
       "chunk_id": "groww-hdfc-silver-etf-fof#min_sip-04",
-      "fetched_at": "2027-01-01",
+      "fetched_at": "2027-01-02",
       "file": "min_sip-04.md",
       "scheme_id": "hdfc-silver-etf-fof-direct-growth",
       "section_title": "min_sip",
@@ -60,7 +60,7 @@
     {
       "authority": "REFERENCE",
       "chunk_id": "groww-hdfc-silver-etf-fof#riskometer-05",
-      "fetched_at": "2027-01-01",
+      "fetched_at": "2027-01-02",
       "file": "riskometer-05.md",
       "scheme_id": "hdfc-silver-etf-fof-direct-growth",
       "section_title": "riskometer",
@@ -74,7 +74,7 @@
     {
       "authority": "REFERENCE",
       "chunk_id": "groww-hdfc-silver-etf-fof#benchmark-06",
-      "fetched_at": "2027-01-01",
+      "fetched_at": "2027-01-02",
       "file": "benchmark-06.md",
       "scheme_id": "hdfc-silver-etf-fof-direct-growth",
       "section_title": "benchmark",
@@ -88,7 +88,7 @@
     {
       "authority": "REFERENCE",
       "chunk_id": "groww-hdfc-silver-etf-fof#overview-07",
-      "fetched_at": "2027-01-01",
+      "fetched_at": "2027-01-02",
       "file": "overview-07.md",
       "scheme_id": "hdfc-silver-etf-fof-direct-growth",
       "section_title": "overview",

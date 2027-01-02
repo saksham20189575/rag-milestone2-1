@@ -1,16 +1,16 @@
 {
   "authority": "REFERENCE",
   "content_file": "content.md",
-  "content_hash": "96d91e3d9dd20e8726d6591c61cea39560f283402edaea1da202bbcc67319a73",
+  "content_hash": "6adaee020bca837522cdbb4804dd6146bd2b23c400c4a5c29cecd8ff18a62ab8",
   "doc_type": "scheme_page",
-  "fetched_at": "2027-01-01",
+  "fetched_at": "2027-01-02",
   "parser": "html",
   "scheme_id": "hdfc-mid-cap-fund-direct-growth",
   "scheme_ids": [
     "hdfc-mid-cap-fund-direct-growth"
   ],
   "source_id": "groww-hdfc-mid-cap",
-  "text_hash": "746bdd536ea7dfa49b40efbb4f2db40bfe4e6cfee2e888fdeb30b7e53e16774c",
+  "text_hash": "b04a513964ccf5162aaaf09d46c2c983bf6129ca10761a6afde20fae606879d8",
   "title": "HDFC Mid Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
   "topics": [
     "expense_ratio",

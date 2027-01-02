@@ -1,8 +1,8 @@
-+6.39%
++6.69%
 3Y annualised
-+0.89% 1D
-NAV: 31 Dec '26
-₹1,275.26
+-0.15% 1D
+NAV: 01 Jan '27
+₹1,273.32
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -15,10 +15,10 @@ Monthly investment
 ₹5,000
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 |---|---|---|---|---|
-| 1 year | ₹60,000 | ₹62,143 | | +3.57% |
-| 3 years | ₹1,80,000 | ₹1,90,324 | | +5.74% |
-| 5 years | ₹3,00,000 | ₹3,78,393 | | +26.13% |
-| 10 years | ₹6,00,000 | ₹11,46,416 | | +91.07% |
+| 1 year | ₹60,000 | ₹62,599 | | +4.33% |
+| 3 years | ₹1,80,000 | ₹1,91,908 | | +6.62% |
+| 5 years | ₹3,00,000 | ₹3,81,606 | | +27.20% |
+| 10 years | ₹6,00,000 | ₹11,56,111 | | +92.69% |
 | Name | Sector | Instruments | Assets |
 |---|---|---|---|
 | ICICI Bank Ltd | Financial | Equity | 10.36% |
@@ -79,7 +79,7 @@ Monthly investment
  ₹100
 | Name | 3Y | 5Y | 10Y | All |
 |---|---|---|---|---|
-| Fund returns | +6.4% | +11.9% | +13.4% | +13.0% |
+| Fund returns | +6.7% | +12.1% | +13.5% | +13.1% |
 | Category average (Equity Large Cap) | +8.9% | +11.0% | +13.8% | +13.0% |
 | Rank (Equity Large Cap) | 53 | 8 | 12 | -- |
 Exit load of 1% if redeemed within 1 year
@@ -87,13 +87,13 @@ from July 1st 2020
 If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 |---|---|---|---|---|
-| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.39% | +12.43% | 2,355.46 |
-| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +5.28% | +11.41% | 2,473.86 |
-| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +0.78% | +9.77% | 59,236.23 |
-| Select DSP Large Cap Fund Direct Growth to compare | DSP Large Cap Fund Direct Growth | -1.27% | +9.45% | 7,740.28 |
-| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | -1.24% | +6.39% | 41,863.23 |
+| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.04% | +12.38% | 2,355.46 |
+| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +4.98% | +11.38% | 2,473.86 |
+| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +0.53% | +9.64% | 59,236.23 |
+| Select Edelweiss Large Cap Fund Direct Growth to compare | Edelweiss Large Cap Fund Direct Growth | +2.07% | +9.04% | 1,561.32 |
+| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | -0.37% | +6.69% | 41,863.23 |
 | Compare | | | | |
-HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹1,275.26.
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 01 Jan 2027 is ₹1,273.32.
 The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ;
 The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.
@@ -115,10 +115,10 @@ Fund benchmarkNIFTY 100 Total Return Index
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹62,143 | | + 3.57 % |
-| 3 years | ₹1,80,000 | ₹1,90,324 | | + 5.74 % |
-| 5 years | ₹3,00,000 | ₹3,78,393 | | + 26.13 % |
-| 10 years | ₹6,00,000 | ₹11,46,416 | | + 91.07 % |
+| 1 year | ₹60,000 | ₹62,599 | | + 4.33 % |
+| 3 years | ₹1,80,000 | ₹1,91,908 | | + 6.62 % |
+| 5 years | ₹3,00,000 | ₹3,81,606 | | + 27.20 % |
+| 10 years | ₹6,00,000 | ₹11,56,111 | | + 92.69 % |
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
@@ -176,15 +176,15 @@ Fund benchmarkNIFTY 100 Total Return Index
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +6.4% | +11.9% | +13.4% | +13.0% |
+| Fund returns | +6.7% | +12.1% | +13.5% | +13.1% |
 | Category average ( Equity Large Cap ) | +8.9% | +11.0% | +13.8% | +13.0% |
 | Rank ( Equity Large Cap ) | 53 | 8 | 12 | -- |
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.39% | +12.43% | 2,355.46 |
-| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +5.28% | +11.41% | 2,473.86 |
-| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +0.78% | +9.77% | 59,236.23 |
-| Select DSP Large Cap Fund Direct Growth to compare | DSP Large Cap Fund Direct Growth | -1.27% | +9.45% | 7,740.28 |
-| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | -1.24% | +6.39% | 41,863.23 |
+| Select Invesco India Large Cap Fund Direct Growth to compare | Invesco India Large Cap Fund Direct Growth | +9.04% | +12.38% | 2,355.46 |
+| Select Bandhan Large Cap Fund Direct Growth to compare | Bandhan Large Cap Fund Direct Growth | +4.98% | +11.38% | 2,473.86 |
+| Select Nippon India Large Cap Fund Direct Growth to compare | Nippon India Large Cap Fund Direct Growth | +0.53% | +9.64% | 59,236.23 |
+| Select Edelweiss Large Cap Fund Direct Growth to compare | Edelweiss Large Cap Fund Direct Growth | +2.07% | +9.04% | 1,561.32 |
+| Select HDFC Large Cap Fund Direct Growth to compare | HDFC Large Cap Fund Direct Growth | -0.37% | +6.69% | 41,863.23 |
 | Compare | | | | |
